@@ -456,3 +456,46 @@ footer.site .foot-links { margin: 12px 0; display: flex; gap: 18px; justify-cont
 
 .faq-item summary:hover { color: var(--gold-soft); }
 .faq-item p { color: var(--muted); margin-top: 10px; font-size: 0.97rem; }
+
+/* ---------- Apps directory ---------- */
+.card .trust {
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-top: 1px dashed var(--card-border);
+  padding-top: 8px;
+  flex: none;
+}
+
+.card .trust strong { color: var(--gold-soft); }
+
+.card code {
+  background: var(--navy-700);
+  padding: 1px 7px;
+  border-radius: 6px;
+  direction: ltr;
+  display: inline-block;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.92em;
+  color: var(--text);
+}
+
+.safety-box {
+  background: var(--card-bg);
+  border: 1px solid var(--gold-dark);
+  border-radius: var(--radius);
+  padding: 10px 22px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.safety-box ul { list-style: none; }
+
+.safety-box li {
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--card-border);
+  font-size: 0.98rem;
+}
+
+.safety-box li:last-child { border-bottom: none; }
+.safety-box li::before { content: "⚠ "; }
+.safety-box li strong { color: var(--gold-soft); }
