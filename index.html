@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NexoraVario — صانع محتوى تقني وخدمات رقمية من الهاتف</title>
 <meta name="description" content="NexoraVario — دروس Termux والذكاء الاصطناعي من الهاتف، منتجات رقمية عملية، وفريق وكلاء ذكاء اصطناعي للمحلات والعيادات والمشاريع. البليدة، الجزائر.">
+<meta property="og:title" content="NexoraVario — صانع محتوى تقني وخدمات رقمية من الهاتف">
+<meta property="og:description" content="NexoraVario — دروس Termux والذكاء الاصطناعي من الهاتف، منتجات رقمية عملية، وفريق وكلاء ذكاء اصطناعي للمحلات والعيادات والمشاريع. البليدة، الجزائر.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adalblida-arch.github.io/nexoravario-site/">
 <link rel="icon" href="assets/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
@@ -41,6 +45,15 @@
   </div>
 </section>
 
+<section class="news-strip" aria-label="جديد">
+  <div class="wrap news-inner">
+    <span class="news-label">جديد</span>
+    <a href="https://www.youtube.com/shorts/QGF96vZuhaY" target="_blank" rel="noopener">🎵 حلقة سونو وصلت: أغنية كاملة من جملة واحدة — شاهدها على يوتيوب</a>
+    <a href="#services">🤝 فيديو فريق وكلاء الذكاء الاصطناعي: خدمة جديدة للمحلات والعيادات</a>
+    <span class="news-item">🌐 إطلاق موقع NexoraVario الرسمي — أنت تتصفحه الآن</span>
+  </div>
+</section>
+
 <main class="wrap">
 
   <!-- ================= المنتجات الرقمية ================= -->
@@ -49,6 +62,18 @@
       <h2>المنتجات الرقمية</h2>
       <p>أدلة وكتيبات عملية بالعربية، مبنية على تجربة حقيقية ومصممة لتستعملها من هاتفك مباشرة. السعر موحد: 500 دج للمنتج الواحد. للطلب راسلنا على تيليجرام وسنرسل لك المنتج مباشرة.</p>
     </div>
+    <div class="filter-bar">
+      <input type="search" id="productSearch" class="filter-input" placeholder="ابحث في المنتجات…" aria-label="ابحث في المنتجات">
+      <div class="chips" id="productChips" role="group" aria-label="تصنيفات المنتجات">
+        <button type="button" class="chip active" data-cat="all">الكل</button>
+        <button type="button" class="chip" data-cat="termux">تيرموكس ولينكس</button>
+        <button type="button" class="chip" data-cat="ai">ذكاء اصطناعي</button>
+        <button type="button" class="chip" data-cat="freelance">عمل حر وبيع</button>
+        <button type="button" class="chip" data-cat="design">تصميم ومحتوى</button>
+        <button type="button" class="chip" data-cat="security">أمان</button>
+      </div>
+    </div>
+    <p class="no-results" id="noResults" hidden>لا توجد منتجات مطابقة لبحثك — جرّب كلمة أخرى أو اختر «الكل».</p>
     <div class="grid">
 
       <article class="card">
@@ -236,8 +261,67 @@
         <div class="meta"><span class="badge">أمن سيبراني</span><a class="btn btn-outline btn-sm" href="articles/protect-phone-accounts.html">اقرأ المقال</a></div>
       </article>
 
+      <article class="card">
+        <div class="icon">🎬</div>
+        <h3>سلسلة أداة اليوم: Ideogram وSuno</h3>
+        <p>ملخص أول حلقتين من سلسلة أداة اليوم: Ideogram لتصميم الصور والشعارات من وصف نصي، وSuno لصناعة أغنية كاملة من جملة واحدة، وكيف تستفيد من كل أداة.</p>
+        <div class="meta"><span class="badge">سلسلة أداة اليوم</span><a class="btn btn-outline btn-sm" href="articles/ai-tools-series.html">اقرأ المقال</a></div>
+      </article>
+
+      <article class="card">
+        <div class="icon">💼</div>
+        <h3>كيفاش تبيع خدماتك من هاتفك في الجزائر</h3>
+        <p>دليل صادق للعمل الحر من الهاتف: منصات خمسات وبريكورام، بناء ثقة الزبون، التسعير بالدينار، الدفع عبر CCP وBaridiMob وEdahabia، وقوة العينة الأولى.</p>
+        <div class="meta"><span class="badge">عمل حر</span><a class="btn btn-outline btn-sm" href="articles/sell-services-phone.html">اقرأ المقال</a></div>
+      </article>
+
+      <article class="card">
+        <div class="icon">🧪</div>
+        <h3>تيرموكس والمختبر القانوني</h3>
+        <p>كيف تستعمل Termux كمختبر لتعلم الأمن السيبراني على هاتفك وشبكتك أنت فقط: ماذا يقدر عليه فعلا، ماذا لا يقدر، وقواعد الأمان والقانون.</p>
+        <div class="meta"><span class="badge">أمن سيبراني</span><a class="btn btn-outline btn-sm" href="articles/termux-cyber-lab.html">اقرأ المقال</a></div>
+      </article>
+
+      <article class="card">
+        <div class="icon">📦</div>
+        <h3>ابنِ أول منتج رقمي وبيعو</h3>
+        <p>من الفكرة إلى ملف PDF نظيف إلى النشر على تيليجرام وMarketplace والتسليم بعد الدفع: خمس خطوات عملية لبناء أول منتج رقمي لك وبيعه.</p>
+        <div class="meta"><span class="badge">منتجات رقمية</span><a class="btn btn-outline btn-sm" href="articles/digital-product-first.html">اقرأ المقال</a></div>
+      </article>
+
     </div>
     <p style="text-align:center; margin-top:22px;"><a class="btn btn-outline" href="articles.html">كل المقالات</a></p>
+  </section>
+
+  <!-- ================= أسئلة شائعة ================= -->
+  <section class="block" id="faq">
+    <div class="section-head">
+      <h2>أسئلة شائعة</h2>
+      <p>أجوبة قصيرة وصادقة عن أكثر ما يسأله الزبائن قبل الشراء أو طلب خدمة.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>كيفاش نشري منتج؟</summary>
+        <p>راسلنا على تيليجرام باسم المنتج الذي تريده، نرسل لك تفاصيل الدفع، وبعد تأكيد الدفع يصلك ملف المنتج مباشرة. كل المنتجات الرقمية بسعر موحد: 500 دج للمنتج الواحد.</p>
+      </details>
+      <details class="faq-item">
+        <summary>كيفاش يوصلني المنتج بعد الدفع؟</summary>
+        <p>بعد تأكيد استلام الدفع نرسل لك ملف PDF مباشرة في محادثة تيليجرام، مع شرح قصير لطريقة الاستفادة منه. التسليم يكون في نفس اليوم غالبا، وغالبا خلال دقائق من التأكيد.</p>
+      </details>
+      <details class="faq-item">
+        <summary>واش هي طرق الدفع؟</summary>
+        <p>نوفر الطرق العملية داخل الجزائر: التحويل عبر CCP، والدفع بـ BaridiMob، وبطاقة Edahabia حيث تتوفر. اتفق معنا على الطريقة قبل الدفع وسنرسل لك المعلومات اللازمة.</p>
+      </details>
+      <details class="faq-item">
+        <summary>الفيديو الإعلاني بشحال وشنو يحتاج مني؟</summary>
+        <p>سعر الفيديو الإعلاني الواحد 1800 دج. منك نحتاج فقط: صور منتجك (أو محلك) ووصفا قصيرا لما تريد إبرازه، وإذا عندك شعار أو ألوان مفضلة ابعثها أيضا. نحن نتكفل بالسيناريو والتعليق الصوتي والمونتاج، ويراجع الفيديو معك قبل النشر.</p>
+      </details>
+      <details class="faq-item">
+        <summary>فريق الوكلاء واش يدير بالضبط؟</summary>
+        <p>فريق وكلاء ذكاء اصطناعي مُدار يعمل لمحلك أو عيادتك أو مشروعك، وينسق عمله نائب المدير وأنت تبقى صاحب القرار. الفريق يرد على رسائل الزبائن في الحين على مدار الساعة، يجيب عن الأسئلة المتكررة، يوجه الطلبات ويحجز المواعيد، ويصنع المحتوى وينشره ويتابع الطلبات — لتركز أنت على خدمة زبائنك.</p>
+      </details>
+    </div>
+    <p style="text-align:center; margin-top:20px;"><a class="btn btn-gold" href="https://t.me/nexoravario1" target="_blank" rel="noopener">عندك سؤال آخر؟ راسلنا على تيليجرام</a></p>
   </section>
 
   <!-- ================= روابط ================= -->
